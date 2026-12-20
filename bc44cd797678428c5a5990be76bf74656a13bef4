@@ -1,0 +1,34 @@
+.github/workflows/external-tests.yml
+  h_1ef368c051bbc1 52-54,56,61,69,100,167,195,209
+.github/workflows/lua.yml
+  h_1ef368c051bbc1 27,35,42,54
+.github/workflows/nix.yml
+  h_1ef368c051bbc1 26-29
+.github/workflows/oxc.yml
+  h_1ef368c051bbc1 33,37
+.github/workflows/panvimdoc.yaml
+  h_1ef368c051bbc1 15,38,63
+.github/workflows/preview.yml
+  h_1ef368c051bbc1 19,21,23,27-29
+.github/workflows/python.yml
+  h_1ef368c051bbc1 44,49,56,61
+.github/workflows/release.yaml
+  h_1ef368c051bbc1 86,101,106,152,235,248,253,304,311,362,375,380,412,444,449,452,467,481,494,499,506,521,535,538,628,671,694,701,716-717,721,724,749,752,755,760,767
+.github/workflows/rust.yml
+  h_1ef368c051bbc1 46,50,55,63,92,95,100,108,126,141,149,157,170,172,183,187,192,198
+.github/workflows/spelling.yaml
+  h_1ef368c051bbc1 24
+.github/workflows/stylua.yaml
+  h_1ef368c051bbc1 32,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc44cd797678428c5a5990be76bf74656a13bef4",
+  "prompts": {},
+  "humans": {
+    "h_1ef368c051bbc1": {
+      "author": "chefgroep <chefadmin@chefgroep.online>"
+    }
+  }
+}
