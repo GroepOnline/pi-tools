@@ -1,0 +1,16 @@
+scripts/benchmark-fff-vs-cli.ts
+  h_1ef368c051bbc1 1-807
+scripts/benchmark-preindex.sh
+  h_1ef368c051bbc1 1-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ab4a1a0f852929c57fbafa1c0e7f5babbd12ab9",
+  "prompts": {},
+  "humans": {
+    "h_1ef368c051bbc1": {
+      "author": "chefgroep <chefadmin@chefgroep.online>"
+    }
+  }
+}
