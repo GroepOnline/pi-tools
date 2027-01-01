@@ -124,3 +124,19 @@ test("exact dependency preflight runs before any wrapper publish", () => {
     assert.ok(workflow.indexOf(generator) < gate);
   }
 });
+
+
+test("PR and main CI cover release preflight changes before package installation", () => {
+  const workflow = readFileSync(join(repo, ".github/workflows/oxc.yml"), "utf8");
+  for (const path of [
+    "scripts/set-npm-version.mjs",
+    "scripts/verify-native-deps.mjs",
+    "scripts/verify-native-deps.test.mjs",
+    ".github/workflows/release.yaml",
+  ]) {
+    assert.equal(workflow.split("      - " + path + "\n").length, 3);
+  }
+  const offline = workflow.indexOf("node --test ../scripts/verify-native-deps.test.mjs");
+  const install = workflow.indexOf("bun install --frozen-lockfile");
+  assert.ok(offline > 0 && offline < install);
+});
