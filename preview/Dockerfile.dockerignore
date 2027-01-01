@@ -1,0 +1,24 @@
+# The preview Dockerfile packs only packages/pi-tools and uses one smoke script.
+**
+!packages
+packages/**
+!packages/pi-tools
+!packages/pi-tools/**
+!preview
+preview/**
+!preview/smoke.sh
+
+# Never overlay installed dependencies with local copies or send runtime data.
+**/.git
+**/node_modules
+**/.env
+**/.env.*
+**/*.env
+**/.npmrc
+**/*.pem
+**/*.key
+**/*.log
+**/dist
+**/coverage
+**/target
+**/__pycache__
