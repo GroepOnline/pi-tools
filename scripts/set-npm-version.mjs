@@ -1,5 +1,6 @@
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { platformPackageNames } from "./verify-native-deps.mjs";
 
 const [pkgDir, version] = process.argv.slice(2);
 if (!pkgDir || !version) {
@@ -40,10 +41,3 @@ if (PLATFORM_DEP_CONSUMERS.includes(pkg.name)) {
 
 writeFileSync(manifestPath, `${JSON.stringify(pkg, null, 2)}\n`);
 console.log(`Set ${pkgDir} to ${version}`);
-
-function platformPackageNames() {
-  return readdirSync("packages")
-    .filter((entry) => entry.startsWith("fff-bin-"))
-    .map((entry) => JSON.parse(readFileSync(join("packages", entry, "package.json"), "utf8")).name)
-    .sort();
-}

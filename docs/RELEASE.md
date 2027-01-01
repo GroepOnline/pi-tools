@@ -17,7 +17,7 @@ On a `v*` tag push:
 
 `workflow_dispatch` can republish the npm packages (and optionally PyPI/crates when enabled) but does **not** create or upload GitHub Release assets; those require a `v*` tag push.
 
-The Node/Bun SDKs load `@ff-labs/fff-bin-*` platform packages from npm. **Do not republish those.** We consume them; we do not own that scope.
+The Node/Bun SDKs load `@ff-labs/fff-bin-*` platform packages from npm. **Do not republish those.** We consume them; we do not own that scope. Before any npm wrapper publication, the release job generates both final wrapper manifests and checks every exact upstream platform package version against the public npm registry. A missing, mismatched, or unverifiable version blocks publication; do not substitute a different native version without a separate compatibility-verified release.
 
 CI on a GroepOnline tag also pins checksums in `install-mcp.sh`, bumps `Formula/fff-mcp.rb`, and commits those files to `main`.
 
